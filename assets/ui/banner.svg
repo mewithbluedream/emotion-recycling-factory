@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="134" viewBox="0 0 700 134">
+<defs>
+ <linearGradient id="g" x2="0.24" y2="1"><stop stop-color="#189f8f"/><stop offset="1" stop-color="#076a69"/></linearGradient>
+ <filter id="f"><feTurbulence type="fractalNoise" baseFrequency=".055" numOctaves="5" stitchTiles="stitch"/></filter>
+ <path id="p" d="M25 30 Q128 1 262 14 Q346 24 458 14 Q566 5 678 32 L650 70 L688 116 Q561 94 443 113 Q330 130 238 113 Q131 93 14 120 L49 71Z"/>
+ <clipPath id="clip"><use href="#p"/></clipPath>
+ <g id="leaf"><path fill="#b0c944" d="M77 70Q46 67 52 39Q82 41 77 70"/><path fill="#93b83c" d="M84 72Q70 42 101 36Q106 61 84 72"/><path fill="#e3bd46" d="M82 82Q61 94 45 80Q59 61 82 82"/></g>
+</defs>
+<use href="#p" fill="url(#g)" stroke-width="10" stroke-linejoin="round" stroke="#ffe4ac"/>
+<g clip-path="url(#clip)"><path filter="url(#f)" opacity=".34" d="M0 0H700V134H0Z"/></g>
+<use href="#leaf"/><use href="#leaf" transform="translate(702 0) scale(-1 1)"/>
+</svg>
